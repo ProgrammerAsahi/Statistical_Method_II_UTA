@@ -1,0 +1,46 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          data exam1_2;
+4          input happiness Species_type  friendliness;
+5          cards;
+26          ;
+27          run;
+
+NOTE: The data set WORK.EXAM1_2 has 20 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+28         data new_exam1_2;
+29         set exam1_2; product = Species_type*friendliness;
+30         RUN;
+
+NOTE: There were 20 observations read from the data set WORK.EXAM1_2.
+NOTE: The data set WORK.NEW_EXAM1_2 has 20 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+31
+32         proc reg data=new_exam1_2;
+33         model happiness = friendliness Species_type product;
+34         output out=results_int p=predicted_happiness;
+35         RUN;
+36         quit;
+NOTE: The data set WORK.RESULTS_INT has 20 observations and 5 variables.
+NOTE: PROCEDURE REG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+37         proc reg data=new_exam1_2;
+38         model product= friendliness Species_type;
+39         run;
+NOTE: PROCEDURE REG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

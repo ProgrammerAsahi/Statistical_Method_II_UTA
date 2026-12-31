@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_exam2_genmod",
+  "source_file": "SM2 exam2 2019 Solution - Xu Li.sas",
+  "source_blob_sha": "8a18aa40fd309adda4322a4c5ff8a5054fceed1b",
+  "source_commit": "35374ffdea242bac8e725bc24e9e4cd5df907809",
+  "notes": "Exam 2 question 1: logistic regression of happy on cake with PROC GENMOD. Sort/GPLOT omitted."
+}

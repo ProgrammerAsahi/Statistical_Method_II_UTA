@@ -1,0 +1,63 @@
+                                                   The Jenner System             10:34 Thursday, December 31, 2026     1
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                             Dependent Variable: happiness                                              
+
+                                         Number of Observations Read        20
+                                         Number of Observations Used        20
+
+                                                 Analysis of Variance                        
+
+                                                       Sum of      Mean
+                          Source                 DF     Squares    Square   F Value    Pr > F
+                          ---------------  --------  ----------  --------  --------  --------
+                          Model                   3      131579     43860    463.46    <.0001
+                          Error                  16  1514.16851  94.63553                    
+                          Corrected Total        19      133094                              
+
+                               Root MSE             9.72808    R-Square            0.9886
+                               Dependent Mean     130.01769    Adj R-Sq            0.9865
+                               Coeff Var            7.48212
+
+                                                  Parameter Estimates                      
+
+                                                    Parameter  Standard                    
+                            Variable            DF   Estimate     Error   t Value  Pr > |t|
+                            ------------  --------  ---------  --------  --------  --------
+                            Intercept            1    3.28893   5.82325      0.56    0.5800
+                            friendliness         1    2.98597   0.09347     31.95    <.0001
+                            Species_type         1   -8.44245  10.45884     -0.81    0.4314
+                            product              1   -1.44380   0.15254     -9.47    <.0001
+
+                                                   The Jenner System             10:34 Thursday, December 31, 2026     2
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                              Dependent Variable: product                                               
+
+                                         Number of Observations Read        20
+                                         Number of Observations Used        20
+
+                                                  Analysis of Variance                        
+
+                                                       Sum of      Mean
+                          Source                 DF     Squares     Square   F Value    Pr > F
+                          ---------------  --------  ----------  ---------  --------  --------
+                          Model                   2       25159      12579     52.58    <.0001
+                          Error                  17  4067.27920  239.25172                    
+                          Corrected Total        19       29226                               
+
+                               Root MSE            15.46776    R-Square            0.8608
+                               Dependent Mean      33.70000    Adj R-Sq            0.8445
+                               Coeff Var           45.89841
+
+                                                  Parameter Estimates                      
+
+                                                    Parameter  Standard                    
+                            Variable            DF   Estimate     Error   t Value  Pr > |t|
+                            ------------  --------  ---------  --------  --------  --------
+                            Intercept            1  -19.86163   7.90727     -2.51    0.0224
+                            friendliness         1    0.37546   0.11745      3.20    0.0053
+                            Species_type         1   61.95589   7.12393      8.70    <.0001
+

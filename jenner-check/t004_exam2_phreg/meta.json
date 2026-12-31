@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_exam2_phreg",
+  "source_file": "SM2 exam2 2019 Solution - Xu Li.sas",
+  "source_blob_sha": "8a18aa40fd309adda4322a4c5ff8a5054fceed1b",
+  "source_commit": "35374ffdea242bac8e725bc24e9e4cd5df907809",
+  "notes": "Exam 2 question 2: PROC PHREG with and without the peas*day_talked time-dependent term."
+}

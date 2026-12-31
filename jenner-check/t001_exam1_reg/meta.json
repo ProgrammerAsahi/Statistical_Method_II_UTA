@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_exam1_reg",
+  "source_file": "SM2 exam1 2019 Solution - Xu Li.sas",
+  "source_blob_sha": "f684318b4842b4ce3ed561c25f9d504aaa2e5f73",
+  "source_commit": "35374ffdea242bac8e725bc24e9e4cd5df907809",
+  "notes": "Exam 1 question 1: PROC REG of IQ on reading with alpha=.06 and CLB. Removed a stray duplicate cards; line; GPLOT omitted."
+}
