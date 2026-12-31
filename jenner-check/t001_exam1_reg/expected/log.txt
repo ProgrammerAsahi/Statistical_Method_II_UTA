@@ -1,0 +1,25 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          data exam1_1;
+4          input IQ reading;
+5          cards;
+26         run;
+
+NOTE: The data set WORK.EXAM1_1 has 20 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+27         proc reg data=exam1_1 alpha=.06;
+28          model IQ = reading / clb;
+29         OUTPUT 	out=results p=predicted_IQ;
+30          run;
+31         quit;
+NOTE: The data set WORK.RESULTS has 20 observations and 3 variables.
+NOTE: PROCEDURE REG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

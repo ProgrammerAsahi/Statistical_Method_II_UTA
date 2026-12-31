@@ -1,0 +1,54 @@
+                                                   The Jenner System             10:34 Thursday, December 31, 2026     1
+
+                                                  The GENMOD Procedure
+
+                                                   Model Information        
+
+                                            Data Set            WORK.TEST2_1
+                                            Distribution            Binomial
+                                            Link Function              Logit
+                                            Dependent Variable         happy
+
+
+                                           Number of Observations Read     20
+                                           Number of Observations Used     20
+                                           Number of Events                10
+                                           Number of Trials                20
+
+
+                                                   Response Profile     
+
+                                               Ordered             Total
+                                                 Value  happy  Frequency
+                                               -------  -----  ---------
+                                                     1  1             10
+                                                     2  0             10
+
+ PROC GENMOD is modeling the probability that happy='1'. One way to change this to model the probability that happy='0'
+ is to specify the DESCENDING option in the PROC statement.                                                            
+
+
+                                        Criteria For Assessing Goodness Of Fit       
+
+                                  Criterion                    DF     Value  Value/DF
+                                  ------------------------  -----  --------  --------
+                                  Log Likelihood                   -10.5918          
+                                  Full Log Likelihood              -10.5918          
+                                  AIC (smaller is better)           25.1836          
+                                  AICC (smaller is better)          25.8895          
+                                  BIC (smaller is better)           27.1751          
+
+
+                                                  Algorithm converged.
+
+
+                                   Analysis Of Maximum Likelihood Parameter Estimates                   
+
+                                                   Standard  Wald 95% Confidence        Wald
+                Parameter            DF  Estimate     Error        Limits         Chi-Square  Pr > ChiSq
+                ---------  -----  -----  --------  --------  ---------  --------  ----------  ----------
+                Intercept             1   -1.9836    1.0411    -4.0242    0.0570        3.63      0.0568
+                cake                  1    0.1212    0.0550     0.0135    0.2289        4.87      0.0274
+                Scale                 0    1.0000    0.0000     1.0000    1.0000                        
+
+                                       NOTE: The scale parameter was held fixed.

@@ -1,0 +1,115 @@
+                                                   The Jenner System             10:34 Thursday, December 31, 2026     1
+
+                                                  The PHREG Procedure
+                                
+                                                   Model Information        
+
+                                            Data Set            WORK.TEST2_2
+                                            Dependent Variable  day_talked  
+                                            Censoring Variable  Censor      
+                                            Censoring Value(s)  0           
+                                            Ties Handling       BRESLOW     
+
+
+                                         Number of Observations Read        21
+                                         Number of Observations Used        21
+
+
+                                   Summary of the Number of Event and Censored Values
+
+                                                                  Percent
+                                      Total     Event  Censored  Censored
+                                   --------  --------  --------  --------
+                                         21        16         5     23.81
+
+
+                                                  Convergence Status              
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+
+                                                 Model Fit Statistics       
+
+                                                         Without        With
+                                           Criterion  Covariates  Covariates
+                                           ---------  ----------  ----------
+                                           -2 LOG L       68.326      60.299
+                                           AIC            68.326      64.299
+                                           SBC            68.326      65.844
+
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio      8.0266         2      0.0181
+                                   Score                 8.6805         2      0.0130
+                                   Wald                  7.6274         2      0.0221
+
+
+                                        Analysis of Maximum Likelihood Estimates                 
+
+                                            Parameter  Standard                            Hazard
+                       Parameter        DF   Estimate     Error  Chi-Square  Pr > ChiSq     Ratio
+                       ---------  --------  ---------  --------  ----------  ----------  --------
+                       tv                1    0.00443   0.00897      0.2434      0.6217     1.004
+                       peas              1    0.02791   0.01047      7.1048      0.0077     1.028
+
+                                                   The Jenner System             10:34 Thursday, December 31, 2026     2
+
+                                                  The PHREG Procedure
+                                
+                                                   Model Information        
+
+                                            Data Set            WORK.TEST2_2
+                                            Dependent Variable  day_talked  
+                                            Censoring Variable  Censor      
+                                            Censoring Value(s)  0           
+                                            Ties Handling       BRESLOW     
+
+
+                                         Number of Observations Read        21
+                                         Number of Observations Used        21
+
+
+                                   Summary of the Number of Event and Censored Values
+
+                                                                  Percent
+                                      Total     Event  Censored  Censored
+                                   --------  --------  --------  --------
+                                         21        16         5     23.81
+
+
+                                                  Convergence Status              
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+
+                                                 Model Fit Statistics       
+
+                                                         Without        With
+                                           Criterion  Covariates  Covariates
+                                           ---------  ----------  ----------
+                                           -2 LOG L       68.326      60.222
+                                           AIC            68.326      66.222
+                                           SBC            68.326      68.540
+
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio      8.1035         3      0.0439
+                                   Score                 8.8953         3      0.0307
+                                   Wald                  7.7595         3      0.0513
+
+
+                                        Analysis of Maximum Likelihood Estimates                    
+
+                                               Parameter  Standard                            Hazard
+                    Parameter              DF   Estimate     Error  Chi-Square  Pr > ChiSq     Ratio
+                    ---------------  --------  ---------  --------  ----------  ----------  --------
+                    tv                      1    0.00478   0.00918      0.2715      0.6023     1.005
+                    peas                    1    0.02333   0.01930      1.4609      0.2268     1.024
+                    peas_day_talked         1  0.0002920   0.00105      0.0777      0.7805     1.000
+

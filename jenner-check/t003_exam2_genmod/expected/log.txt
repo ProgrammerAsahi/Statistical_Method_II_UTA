@@ -1,0 +1,33 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          data test2_1;  input cake happy ;
+4          cards;
+27          run;
+
+NOTE: Jenner went to a new line when the INPUT statement reached past the end of a line.
+NOTE: The data set WORK.TEST2_1 has 20 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+28          proc genmod data=test2_1 descending;
+29            model happy =  cake / dist=bin link=logit;
+30         output out=logresults p = pred_probs;
+31         run;
+NOTE: PROC GENMOD is modeling the probability that happy='1'. One way to change this to model the probability that happy='0' is to specify the DESCENDING option in the PROC statement.
+NOTE: The Pearson chi-square and deviance are not computed since the AGGREGATE option is not specified.
+NOTE: Algorithm converged.
+NOTE: The scale parameter was held fixed.
+NOTE: The data set WORK.LOGRESULTS has 20 observations and 3 variables.
+NOTE: PROC GENMOD iterated until a Newton-Raphson step changed no estimate by 1E-10. SAS 9.4 stops earlier by default
+      (CONVERGE=1E-4). Results can differ from SAS 9.4 in the trailing digits. JNUMERIC=SAS94 uses the documented SAS
+      9.4 method, or the closest reconstruction of it, for the stopping point of the fit; this has not been confirmed
+      against SAS 9.4 output.
+NOTE: PROCEDURE GENMOD used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+32

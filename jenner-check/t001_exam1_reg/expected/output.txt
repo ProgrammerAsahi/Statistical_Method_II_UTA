@@ -1,0 +1,30 @@
+                                                   The Jenner System             10:34 Thursday, December 31, 2026     1
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                                 Dependent Variable: IQ                                                 
+
+                                         Number of Observations Read        20
+                                         Number of Observations Used        20
+
+                                                 Analysis of Variance                        
+
+                                                      Sum of      Mean
+                          Source                 DF   Squares      Square   F Value    Pr > F
+                          ---------------  --------  --------  ----------  --------  --------
+                          Model                   1     38990       38990     32.60    <.0001
+                          Error                  18     21527  1195.97091                    
+                          Corrected Total        19     60517                                
+
+                               Root MSE            34.58281    R-Square            0.6443
+                               Dependent Mean     134.21078    Adj R-Sq            0.6245
+                               Coeff Var           25.76754
+
+                                                  Parameter Estimates                                
+
+                                       Parameter  Standard                                           
+                  Variable         DF   Estimate     Error   t Value  Pr > |t|  94% Confidence Limits
+                  ---------  --------  ---------  --------  --------  --------  ----------  ---------
+                  Intercept         1   53.26956  16.14800      3.30    0.0040    20.85942   85.67969
+                  reading           1    1.49891   0.26252      5.71    <.0001     0.97202    2.02580
+

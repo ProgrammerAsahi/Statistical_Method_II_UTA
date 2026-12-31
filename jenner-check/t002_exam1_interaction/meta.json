@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_exam1_interaction",
+  "source_file": "SM2 exam1 2019 Solution - Xu Li.sas",
+  "source_blob_sha": "f684318b4842b4ce3ed561c25f9d504aaa2e5f73",
+  "source_commit": "35374ffdea242bac8e725bc24e9e4cd5df907809",
+  "notes": "Exam 1 question 2: happiness regressed on friendliness, Species_type and their product, plus the product-on-main-effects model. GPLOT omitted."
+}
